@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <header class="cabecalho">
+        <nav class="menu" aria-label="Navegação principal">
+            <a class="botao" href="Home.html">Home</a>
+            <a class="botao" href="Basica.html">Basica</a>
+            <a class="botao" href="Tabela.html">Tabela</a>
+            <a class="botao" href="Lista.html">Lista</a>
+            <a class="botao" href="ImageVideo.html">Imagem e Vídeo</a>
+            <a class="botao" href="Sites.html">Sites Favoritos</a>
+        </nav>
+    </header>
+    <main class="conteudo">
+        <h1>Formulário</h1>
+        <form class="formulario" action="#" method="post">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha">
+
+            <label for="data">Data de nascimento:</label>
+            <input type="date" id="data" name="data">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+            <label>
+                <input type="checkbox" name="aceite">
+                Aceito os termos
+            </label>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+</body>
+</html>

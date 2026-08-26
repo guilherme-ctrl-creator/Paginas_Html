@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.cabecalho {
+    background: #fff;
+    text-align: center;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px;
+}
+
+.botao {
+    padding: 10px 16px;
+    border: 2px solid #111;
+    color: #111;
+    background: #fff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.botao:hover,
+.botao:focus {
+    background: #111;
+    color: #fff;
+}
+
+.conteudo {
+    width: min(900px, calc(100% - 32px));
+    margin: 32px auto;
+    padding-bottom: 72px;
+}
+
+.rodape {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    background: #fff;
+    padding: 16px;
+    border-top: 1px solid #111;
+    text-align: center;
+}
+
+.formulario {
+    max-width: 500px;
+    display: grid;
+    gap: 8px;
+}
+
+.formulario input:not([type="checkbox"]),
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    font: inherit;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.formulario button {
+    width: max-content;
+    padding: 10px 20px;
+    background: #111;
+    color: #fff;
+    cursor: pointer;
+}
+
+.imagem,
+.video {
+    display: block;
+    width: min(100%, 640px);
+    margin-bottom: 20px;
+}
+
+.video {
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.tabela-horarios {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela-horarios th,
+.tabela-horarios td {
+    border: 1px solid #111;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabela-horarios th {
+    background: #111;
+    color: #fff;
+}
+
+.conteudo a {
+    color: #111;
+}
